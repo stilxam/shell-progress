@@ -1,0 +1,8 @@
+{
+  "name": "shell-progress",
+  "version": "0.1.0",
+  "description": "Live tqdm-style progress bars above the prompt for background shells",
+  "author": { "name": "stilxam" },
+  "license": "LicenseRef-MITNC-1.1",
+  "types": "./types/index.d.ts"
+}

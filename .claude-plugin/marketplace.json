@@ -1,0 +1,5 @@
+{
+  "name": "stilxam-mods",
+  "owner": { "name": "stilxam" },
+  "plugins": [{ "name": "shell-progress", "source": "./" }]
+}
